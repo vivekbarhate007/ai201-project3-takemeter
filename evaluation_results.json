@@ -1,0 +1,24 @@
+{
+  "model": "distilbert-base-uncased",
+  "baseline_model": "llama-3.3-70b-versatile",
+  "test_set_size": 43,
+  "label_map": {
+    "analysis": 0,
+    "hot_take": 1,
+    "reaction": 2
+  },
+  "finetuned_accuracy": 0.814,
+  "finetuned_per_class_f1": {
+    "analysis": 0.7895,
+    "hot_take": 0.6,
+    "reaction": 1.0
+  },
+  "baseline_accuracy": 0.9767,
+  "baseline_per_class_f1": {
+    "analysis": 0.9655,
+    "hot_take": 0.9655,
+    "reaction": 1.0
+  },
+  "improvement": -0.1628,
+  "baseline_parseable": 43
+}

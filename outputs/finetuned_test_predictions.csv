@@ -1,0 +1,44 @@
+text,true_label,pred_label,confidence,correct,notes
+The Mavs are a one-and-done team every year as long as Luka refuses to play any defense at all.,hot_take,analysis,0.4607622027397156,False,
+"The Mavs' defense improved because of the Gafford/Lively rim presence. Their rim FG% allowed dropped from 67% to 61% after the trade, and that single change took them from a play-in defense to a top-10 unit.",analysis,analysis,0.8032258749008179,True,
+"Jrue Holiday's value is almost invisible in the box score but obvious on film — he takes the toughest perimeter assignment, makes the right rotation every time, and his teams have a consistently better defense with him on.",analysis,analysis,0.8205024600028992,True,
+"Nooooo not again. I can't watch this team blow another lead, my heart can't take it.",reaction,reaction,0.74647057056427,True,
+"I'm sitting here in total stunned silence, I genuinely don't even know how to process what just happened, that comeback came out of absolutely nowhere and now my hands are shaking and my voice is completely gone and I won't sleep tonight.",reaction,reaction,0.7137769460678101,True,long reaction
+"Kyrie is the most talented guard ever. Pure handles and shotmaking, nobody in history could match it.",hot_take,analysis,0.4929298460483551,False,
+"Mark my words, this whole Wolves core is going to be broken up within two years and everyone is going to pretend they saw it coming, because that's what always happens with overhyped teams that never actually win anything important.",hot_take,hot_take,0.6439951062202454,True,long hot_take
+YESSIR!!! 30 footer in his face!!! get this man the MVP right now!!!,reaction,reaction,0.5159289240837097,True,
+"Mobley's defensive versatility is the Cavs' best asset — he can switch onto guards and still protect the rim, and Cleveland's defensive rating with him at the 5 is elite. He's a Defensive Player of the Year-level anchor already.",analysis,analysis,0.8175436854362488,True,
+Curry draws two defenders 90% of the time off one screen. That's the entire offense.,analysis,analysis,0.7916467785835266,True,short analysis
+so so so frustrating. how do you lose that game. how.,reaction,reaction,0.7515455484390259,True,
+"The Cavs will never win with Mitchell and Garland together. Two small guards, no defense, doomed roster.",hot_take,analysis,0.6154723763465881,False,
+"The Magic's offense is so bad they'll never be a real threat, no matter how good the defense gets. Capped.",hot_take,analysis,0.6734173893928528,False,
+"Donovan Mitchell is a stat machine who can't win a playoff series. Great numbers, zero deep runs, every year.",hot_take,hot_take,0.5223168134689331,True,
+"Steph is the most important player in NBA history. Changed the entire sport, nobody else can say that.",hot_take,hot_take,0.6343989372253418,True,
+"Jokic's stats are empty, triple-doubles in garbage time, the Nuggets are nothing without him so how good is he really.",hot_take,analysis,0.6752666234970093,False,"stat dismissed, no reasoning → hot_take"
+"Detroit's young core actually defends well — they're middle of the pack in defensive rating despite the record. Their problem is purely halfcourt offense, where they're bottom 3 in efficiency and turn it over too much.",analysis,analysis,0.836576521396637,True,
+Goosebumps. The whole arena just erupted and so did my living room.,reaction,reaction,0.7123794555664062,True,
+Pure elation. That comeback restored my faith in this entire franchise.,reaction,reaction,0.6607754230499268,True,
+"Luka is a better scorer than Jordan ever was. Different era, sure, but the talent is just on another level.",hot_take,hot_take,0.5173202753067017,True,comparison with no real support → hot_take
+THAT WAS FILTHY. He broke the guy's ankles and casually hit the three. Cold.,reaction,reaction,0.5882087349891663,True,
+"Call it cope if you want, but the film is clear — they keep switching Brunson onto the roll man and giving up 1.1 PPP. It's a personnel problem, not effort.",analysis,analysis,0.5979968905448914,True,"film evidence, defensive framing → analysis"
+"The way people talk about the Celtics like they're some unbeatable dynasty is genuinely delusional, they got every break imaginable last year and the second they run into real competition the whole thing is going to come crashing down.",hot_take,hot_take,0.6511801481246948,True,long hot_take
+"The Pacers are a fun regular-season team that gets exposed in May. Pretty offense, no defense, no chance.",hot_take,analysis,0.5455727577209473,False,
+Cleveland's offense hums when Garland and Mitchell stagger their minutes so there's always a creator on the floor. The drop-off in the bench units the year they overlapped too much was the whole reason they got bounced early.,analysis,analysis,0.8141701221466064,True,
+"Trae has like a negative defensive rating or whatever, he literally loses you games single-handedly every single night, unplayable.",hot_take,analysis,0.6059410572052002,False,decorative stat reference → hot_take
+"The Nuggets' bench was the difference between a title and a second-round exit. When they had a functional second unit their net rating held up in the non-Jokic minutes; the year they didn't, those minutes sank them.",analysis,analysis,0.7660508751869202,True,
+"Boston's defense breaks the moment you force Tatum to navigate screens. Go look at the 4th quarter play-by-play: every high pick-and-roll they ran at him got a switch into a mismatch, and they scored on 7 of 9 of those possessions. That's not variance, that's a scheme problem.",analysis,analysis,0.8117968440055847,True,
+HE SAVED THE BALL AND HIT THE THREE. I have never screamed louder in my life.,reaction,reaction,0.5176400542259216,True,
+"I am so done with this coaching, that timeout was insane, I'm furious, why do we always do this to ourselves, heartbreaking loss.",reaction,reaction,0.7014097571372986,True,complaint but venting → reaction
+OKC's rim FG% allowed is top 3. Chet changed their whole defensive ceiling.,analysis,analysis,0.7805472612380981,True,short analysis
+"The Cavs' four-out lineups with Mobley at the 5 outscore opponents by 13 per 100. The double-big lineups are -2. The data is screaming at them to stagger Allen and Mobley, but they keep starting them together.",analysis,analysis,0.7745988965034485,True,
+"The Knicks are the most overrated team in the league. Good regular-season record, zero shot at a title.",hot_take,analysis,0.4712512493133545,False,
+"I am sprinting around my apartment, I already called my brother, I called my dad, I'm texting everyone I have ever met in my life, WE ACTUALLY DID IT, I have waited my entire life for this exact moment and I am so not okay right now.",reaction,reaction,0.7129420042037964,True,long reaction
+"The Rockets are a fringe play-in team pretending to be contenders. All hype, no substance on that roster.",hot_take,hot_take,0.6525972485542297,True,
+"If you watch the film, Sabonis sets the best screens in the league because he holds them a beat longer and re-screens. The Kings lead the league in points per pick-and-roll partly because of that one detail most people don't notice.",analysis,analysis,0.6737706065177917,True,
+"Watching him struggle out there genuinely breaks my heart, I can't take it, somebody turn it off, I'm done for the night, I'm out.",reaction,reaction,0.6897119879722595,True,emotion-dominant → reaction
+"Historically, teams that win the regular-season turnover battle by 3+ have a far higher playoff series win rate. OKC led the league in that margin, which is a big reason their underlying numbers projected them as title favorites.",analysis,analysis,0.6849822402000427,True,stat-driven but slightly general claim
+"Pascal Siakam's mid-post game is the cheat code for Indiana — he gets a clean look against almost any single coverage, and it gives them a reliable halfcourt bucket when their pace-and-space offense gets bogged down late.",analysis,analysis,0.8287947773933411,True,
+"Pure joy right now. Doesn't matter what happens next, tonight was special.",reaction,reaction,0.7272598743438721,True,
+I'm done. I literally can't. We had it in the bag and threw it away. Heartbroken.,reaction,reaction,0.7571120858192444,True,
+"Yeah Luka plays no defense, but he generates 1.18 points per possession as the pick-and-roll handler, which more than covers what he gives up. The math works.",analysis,analysis,0.7904778718948364,True,concedes then evidences → analysis
+My whole apartment is shaking from how loud I just yelled. WHAT A GAME.,reaction,reaction,0.7310741543769836,True,

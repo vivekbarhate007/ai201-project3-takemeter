@@ -1,0 +1,16 @@
+# Secrets — NEVER commit the Groq key
+.env
+*.key
+
+# Model weights are large (~270MB) — regenerate with `python3 -m src.finetune`
+outputs/takemeter-model/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS
+.DS_Store

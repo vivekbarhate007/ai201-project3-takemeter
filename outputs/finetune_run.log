@@ -1,0 +1,93 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Device: cpu
+Train 196 | Val 42 | Test 43
+Map:   0%|          | 0/196 [00:00<?, ? examples/s]Map: 100%|██████████| 196/196 [00:00<00:00, 7829.37 examples/s]
+Map:   0%|          | 0/42 [00:00<?, ? examples/s]Map: 100%|██████████| 42/42 [00:00<00:00, 11538.66 examples/s]
+Map:   0%|          | 0/43 [00:00<?, ? examples/s]Map: 100%|██████████| 43/43 [00:00<00:00, 11014.05 examples/s]
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 9652.29it/s]
+[transformers] [1mDistilBertForSequenceClassification LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     | 
+------------------------+------------+-
+vocab_transform.weight  | UNEXPECTED | 
+vocab_transform.bias    | UNEXPECTED | 
+vocab_layer_norm.bias   | UNEXPECTED | 
+vocab_layer_norm.weight | UNEXPECTED | 
+vocab_projector.bias    | UNEXPECTED | 
+pre_classifier.weight   | MISSING    | 
+classifier.weight       | MISSING    | 
+pre_classifier.bias     | MISSING    | 
+classifier.bias         | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+Fine-tuning...
+  0%|          | 0/52 [00:00<?, ?it/s]/Users/vivekbarhate/.pyenv/versions/3.10.13/lib/python3.10/site-packages/torch/utils/data/dataloader.py:752: UserWarning: 'pin_memory' argument is set as true but not supported on MPS now, device pinned memory won't be used.
+  super().__init__(loader)
+  2%|▏         | 1/52 [00:00<00:13,  3.77it/s]  4%|▍         | 2/52 [00:00<00:19,  2.59it/s]  6%|▌         | 3/52 [00:01<00:17,  2.79it/s]  8%|▊         | 4/52 [00:01<00:17,  2.78it/s] 10%|▉         | 5/52 [00:01<00:17,  2.71it/s] 12%|█▏        | 6/52 [00:02<00:16,  2.77it/s] 13%|█▎        | 7/52 [00:02<00:16,  2.72it/s] 15%|█▌        | 8/52 [00:02<00:15,  2.81it/s] 17%|█▋        | 9/52 [00:03<00:15,  2.76it/s] 19%|█▉        | 10/52 [00:03<00:15,  2.80it/s]                                                19%|█▉        | 10/52 [00:03<00:15,  2.80it/s] 21%|██        | 11/52 [00:03<00:14,  2.75it/s] 23%|██▎       | 12/52 [00:04<00:14,  2.84it/s] 25%|██▌       | 13/52 [00:05<00:24,  1.60it/s]{'loss': '1.089', 'grad_norm': '1.622', 'learning_rate': '3.6e-06', 'epoch': '0.7692'}
+
+  0%|          | 0/2 [00:00<?, ?it/s][A
+100%|██████████| 2/2 [00:00<00:00, 18.85it/s][A                                               
+                                             [A 25%|██▌       | 13/52 [00:06<00:24,  1.60it/s]
+100%|██████████| 2/2 [00:00<00:00, 18.85it/s][A
+                                             [A{'eval_loss': '1.068', 'eval_accuracy': '0.6905', 'eval_runtime': '0.4738', 'eval_samples_per_second': '88.65', 'eval_steps_per_second': '4.221', 'epoch': '1'}
+
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s][A
+Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  6.25it/s][AWriting model shards: 100%|██████████| 1/1 [00:00<00:00,  6.24it/s]
+/Users/vivekbarhate/.pyenv/versions/3.10.13/lib/python3.10/site-packages/torch/utils/data/dataloader.py:752: UserWarning: 'pin_memory' argument is set as true but not supported on MPS now, device pinned memory won't be used.
+  super().__init__(loader)
+ 27%|██▋       | 14/52 [00:07<00:34,  1.11it/s] 29%|██▉       | 15/52 [00:07<00:26,  1.38it/s] 31%|███       | 16/52 [00:07<00:22,  1.62it/s] 33%|███▎      | 17/52 [00:08<00:18,  1.88it/s] 35%|███▍      | 18/52 [00:08<00:16,  2.12it/s] 37%|███▋      | 19/52 [00:08<00:14,  2.34it/s] 38%|███▊      | 20/52 [00:09<00:13,  2.45it/s]                                                38%|███▊      | 20/52 [00:09<00:13,  2.45it/s] 40%|████      | 21/52 [00:09<00:11,  2.61it/s] 42%|████▏     | 22/52 [00:09<00:10,  2.77it/s] 44%|████▍     | 23/52 [00:10<00:10,  2.88it/s] 46%|████▌     | 24/52 [00:10<00:09,  2.97it/s] 48%|████▊     | 25/52 [00:10<00:09,  3.00it/s] 50%|█████     | 26/52 [00:11<00:09,  2.86it/s]{'loss': '1.065', 'grad_norm': '2.621', 'learning_rate': '7.6e-06', 'epoch': '1.538'}
+
+  0%|          | 0/2 [00:00<?, ?it/s][A                                               
+                                     [A 50%|█████     | 26/52 [00:11<00:09,  2.86it/s]
+100%|██████████| 2/2 [00:00<00:00, 67.79it/s][A
+                                             [A{'eval_loss': '0.9737', 'eval_accuracy': '0.8333', 'eval_runtime': '0.3028', 'eval_samples_per_second': '138.7', 'eval_steps_per_second': '6.605', 'epoch': '2'}
+
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s][A
+Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  6.93it/s][AWriting model shards: 100%|██████████| 1/1 [00:00<00:00,  6.92it/s]
+/Users/vivekbarhate/.pyenv/versions/3.10.13/lib/python3.10/site-packages/torch/utils/data/dataloader.py:752: UserWarning: 'pin_memory' argument is set as true but not supported on MPS now, device pinned memory won't be used.
+  super().__init__(loader)
+ 52%|█████▏    | 27/52 [00:12<00:16,  1.52it/s] 54%|█████▍    | 28/52 [00:12<00:13,  1.81it/s] 56%|█████▌    | 29/52 [00:13<00:11,  2.06it/s] 58%|█████▊    | 30/52 [00:13<00:09,  2.28it/s]                                                58%|█████▊    | 30/52 [00:13<00:09,  2.28it/s] 60%|█████▉    | 31/52 [00:13<00:08,  2.49it/s] 62%|██████▏   | 32/52 [00:14<00:07,  2.68it/s] 63%|██████▎   | 33/52 [00:14<00:06,  2.80it/s] 65%|██████▌   | 34/52 [00:14<00:06,  2.88it/s] 67%|██████▋   | 35/52 [00:15<00:05,  2.99it/s] 69%|██████▉   | 36/52 [00:15<00:05,  3.09it/s] 71%|███████   | 37/52 [00:15<00:04,  3.13it/s] 73%|███████▎  | 38/52 [00:15<00:04,  3.17it/s] 75%|███████▌  | 39/52 [00:16<00:04,  2.86it/s]{'loss': '0.9824', 'grad_norm': '2.122', 'learning_rate': '1.16e-05', 'epoch': '2.308'}
+
+  0%|          | 0/2 [00:00<?, ?it/s][A                                               
+                                     [A 75%|███████▌  | 39/52 [00:16<00:04,  2.86it/s]
+100%|██████████| 2/2 [00:00<00:00, 84.61it/s][A
+                                             [A{'eval_loss': '0.7099', 'eval_accuracy': '0.9048', 'eval_runtime': '0.2851', 'eval_samples_per_second': '147.3', 'eval_steps_per_second': '7.014', 'epoch': '3'}
+
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s][A
+Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  6.54it/s][AWriting model shards: 100%|██████████| 1/1 [00:00<00:00,  6.53it/s]
+/Users/vivekbarhate/.pyenv/versions/3.10.13/lib/python3.10/site-packages/torch/utils/data/dataloader.py:752: UserWarning: 'pin_memory' argument is set as true but not supported on MPS now, device pinned memory won't be used.
+  super().__init__(loader)
+ 77%|███████▋  | 40/52 [00:17<00:07,  1.53it/s]                                                77%|███████▋  | 40/52 [00:17<00:07,  1.53it/s] 79%|███████▉  | 41/52 [00:18<00:06,  1.83it/s] 81%|████████  | 42/52 [00:18<00:04,  2.11it/s] 83%|████████▎ | 43/52 [00:18<00:03,  2.36it/s] 85%|████████▍ | 44/52 [00:18<00:03,  2.55it/s] 87%|████████▋ | 45/52 [00:19<00:02,  2.73it/s] 88%|████████▊ | 46/52 [00:19<00:02,  2.80it/s] 90%|█████████ | 47/52 [00:19<00:01,  2.87it/s] 92%|█████████▏| 48/52 [00:20<00:01,  2.98it/s] 94%|█████████▍| 49/52 [00:20<00:00,  3.04it/s] 96%|█████████▌| 50/52 [00:20<00:00,  3.08it/s]                                                96%|█████████▌| 50/52 [00:21<00:00,  3.08it/s] 98%|█████████▊| 51/52 [00:21<00:00,  3.14it/s]100%|██████████| 52/52 [00:21<00:00,  3.33it/s]{'loss': '0.8276', 'grad_norm': '5.429', 'learning_rate': '1.56e-05', 'epoch': '3.077'}
+{'loss': '0.565', 'grad_norm': '3.41', 'learning_rate': '1.96e-05', 'epoch': '3.846'}
+
+  0%|          | 0/2 [00:00<?, ?it/s][A                                               
+                                     [A100%|██████████| 52/52 [00:21<00:00,  3.33it/s]
+100%|██████████| 2/2 [00:00<00:00, 84.97it/s][A
+                                             [A{'eval_loss': '0.4283', 'eval_accuracy': '0.9524', 'eval_runtime': '0.2839', 'eval_samples_per_second': '147.9', 'eval_steps_per_second': '7.045', 'epoch': '4'}
+
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s][A
+Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  4.36it/s][AWriting model shards: 100%|██████████| 1/1 [00:00<00:00,  4.36it/s]
+                                               100%|██████████| 52/52 [00:22<00:00,  3.33it/s]100%|██████████| 52/52 [00:22<00:00,  2.27it/s]
+{'train_runtime': '22.67', 'train_samples_per_second': '34.59', 'train_steps_per_second': '2.294', 'train_loss': '0.8883', 'epoch': '4'}
+Done. Saving model.
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  7.08it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  7.07it/s]
+/Users/vivekbarhate/.pyenv/versions/3.10.13/lib/python3.10/site-packages/torch/utils/data/dataloader.py:752: UserWarning: 'pin_memory' argument is set as true but not supported on MPS now, device pinned memory won't be used.
+  super().__init__(loader)
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 20.55it/s]
+
+Fine-tuned accuracy: 0.814
+
+              precision    recall  f1-score   support
+
+    analysis       0.65      1.00      0.79        15
+    hot_take       1.00      0.43      0.60        14
+    reaction       1.00      1.00      1.00        14
+
+    accuracy                           0.81        43
+   macro avg       0.88      0.81      0.80        43
+weighted avg       0.88      0.81      0.80        43
+
+Saved /Users/vivekbarhate/PERSONAL/Resume And Applications/201 Codepath/confusion_matrix.png
+Saved /Users/vivekbarhate/PERSONAL/Resume And Applications/201 Codepath/outputs/finetuned_test_predictions.csv
+Saved outputs/finetuned_metrics.json

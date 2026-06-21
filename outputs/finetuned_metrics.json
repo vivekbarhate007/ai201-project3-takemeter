@@ -1,0 +1,59 @@
+{
+  "accuracy": 0.813953488372093,
+  "report": {
+    "analysis": {
+      "precision": 0.6521739130434783,
+      "recall": 1.0,
+      "f1-score": 0.7894736842105263,
+      "support": 15.0
+    },
+    "hot_take": {
+      "precision": 1.0,
+      "recall": 0.42857142857142855,
+      "f1-score": 0.6,
+      "support": 14.0
+    },
+    "reaction": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 14.0
+    },
+    "accuracy": 0.813953488372093,
+    "macro avg": {
+      "precision": 0.8840579710144928,
+      "recall": 0.8095238095238096,
+      "f1-score": 0.7964912280701754,
+      "support": 43.0
+    },
+    "weighted avg": {
+      "precision": 0.8786653185035389,
+      "recall": 0.813953488372093,
+      "f1-score": 0.796328029375765,
+      "support": 43.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      15,
+      0,
+      0
+    ],
+    [
+      8,
+      6,
+      0
+    ],
+    [
+      0,
+      0,
+      14
+    ]
+  ],
+  "labels": [
+    "analysis",
+    "hot_take",
+    "reaction"
+  ],
+  "test_size": 43
+}

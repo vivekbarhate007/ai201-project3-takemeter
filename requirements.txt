@@ -1,0 +1,12 @@
+# TakeMeter — local pipeline dependencies
+# (All are pre-installed on Google Colab; listed here for local reproduction.)
+transformers>=4.40
+datasets>=2.18
+torch>=2.1
+scikit-learn>=1.3
+accelerate>=0.26
+pandas>=2.0
+numpy>=1.24
+matplotlib>=3.7
+groq>=0.4          # zero-shot baseline
+streamlit>=1.30    # deployed interface (app.py)
